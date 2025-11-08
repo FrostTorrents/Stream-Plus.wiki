@@ -95,7 +95,7 @@ After a set hour, autoplay is blocked unless the title is in a kids-safe list or
 Send the current Plex Web tab’s timing/rules to an external player or cast session (best-effort bridge).
 - **How:** minimal local bridge API; optional companion page; state polling
 
-### Plex Plus Companion
+### Stream Plus Companion
 A tiny helper (optional) that can receive “sleep” events to dim room lights or show a bedside prompt.
 - **How:** local LAN webhook or user-supplied URLs; strictly opt-in  
 - **Prefs:** `hookSleepUrl`, `hookResumeUrl`, `hookTimeoutMs`
