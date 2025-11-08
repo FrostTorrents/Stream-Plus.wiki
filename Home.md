@@ -1,8 +1,8 @@
-# Welcome to the Plex-Plus wiki!
+# Welcome to the Stream-Plus wiki!
 
-Plex Plus is a lightweight browser extension that adds a reliable sleep timer and a few quality-of-life features to Plex Web. It keeps everything local to your browser and does not phone home.
+Stream Plus is a lightweight browser extension that adds a reliable sleep timer and a few quality-of-life features to Plex Web. It keeps everything local to your browser and does not phone home.
 
-Repo: https://github.com/FrostTorrents/Plex-Plus
+Repo: https://github.com/FrostTorrents/Stream-Plus
 
 ---
 
@@ -26,7 +26,7 @@ Repo: https://github.com/FrostTorrents/Plex-Plus
 ---
 
 ## What is it
-Plex Plus adds a minimal on-screen timer, fade to sleep, per-show rules, and an automatic skipper for intros, recaps, and credits. Designed for Plex Web on Chromium-based browsers.
+Stream Plus adds a minimal on-screen timer, fade to sleep, per-show rules, and an automatic skipper for intros, recaps, and credits. Designed for Plex Web on Chromium-based browsers.
 
 **Supported browsers:** Chrome, Edge, Brave, Opera, and most Chromium-based browsers  
 **Firefox:** Add-on is planned next
@@ -50,7 +50,7 @@ Plex Plus adds a minimal on-screen timer, fade to sleep, per-show rules, and an 
 
 # Install
 
-Plex Plus is a Manifest V3 extension that runs in Chromium-based browsers.
+Stream Plus is a Manifest V3 extension that runs in Chromium-based browsers.
 
 **Tested:** Chrome, Edge, Brave, Opera (and most Chromium-based browsers)  
 **Firefox:** Add-on is planned next
@@ -81,8 +81,8 @@ This installs the extension from the source folder so you can update by pulling 
 
 ### 3) Load the folder
 - Click **Load unpacked**
-- Select the **Plex-Plus** folder (the one with `manifest.json` in it)
-- You should now see **Plex Plus** listed and enabled
+- Select the **Stream Plus** folder (the one with `manifest.json` in it)
+- You should now see **Stream Plus** listed and enabled
 
 > If you see “Manifest is not valid JSON”, check that `manifest.json` has no trailing commas and that you selected the correct folder.
 
@@ -93,7 +93,7 @@ This installs the extension from the source folder so you can update by pulling 
 When you pull new changes from GitHub:
 
 - Go to your extensions page  
-- Click **Reload** (Chrome/Brave) or **Update** (Edge/Opera) on **Plex Plus**  
+- Click **Reload** (Chrome/Brave) or **Update** (Edge/Opera) on **Stream Plus**  
 - Refresh your Plex Web tab
 
 ---
@@ -101,7 +101,7 @@ When you pull new changes from GitHub:
 ## Basic usage check (first run)
 
 1. Open **Plex Web** (plex.tv) and start playing any video  
-2. Click the **Plex Plus** toolbar icon  
+2. Click the **Stream Plus** toolbar icon  
 3. Pick a preset (15/30/60) or set a custom time, choose the end action, and click **Start**  
 4. Look for the small overlay at the **bottom-right** of the player  
    - Use **−10m / +10m** to adjust on the fly  
@@ -151,7 +151,7 @@ No telemetry or external requests.
 ## Uninstall
 
 - Open your extensions page  
-- Remove or disable **Plex Plus**  
+- Remove or disable **Stream Plus**  
 - Local settings and rules stored in `chrome.storage.local` will be removed when the extension is removed
 
 ---
@@ -159,13 +159,13 @@ No telemetry or external requests.
 ## Firefox (planned)
 
 A Firefox add-on is next on the roadmap. If you’re interested in testing, watch or comment on the GitHub issues:
-https://github.com/FrostTorrents/Plex-Plus/issues
+https://github.com/FrostTorrents/Stream-Plus/issues
 
 ---
 
 ## Quick start
 1. Open Plex Web and begin playing a video.  
-2. Click the Plex Plus toolbar icon to open the popup.  
+2. Click the Stream Plus toolbar icon to open the popup.  
 3. Set a preset or a custom time, choose the end action, and press **Start**.  
 4. Use the on-screen timer to nudge time with **−10m / +10m** or **Cancel**.
 
@@ -269,7 +269,7 @@ The extension restores an in-flight timer and the overlay when playback resumes.
 - Local binge suggestion cards in the popup  
 - Optional tiny countdown integrated near the player controls
 
-Track progress here: https://github.com/FrostTorrents/Plex-Plus/issues
+Track progress here: https://github.com/FrostTorrents/Stream-Plus/issues
 
 ---
 
