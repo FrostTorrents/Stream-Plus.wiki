@@ -48,9 +48,20 @@ Plex Plus adds a minimal on-screen timer, fade to sleep, per-show rules, and an 
 
 ---
 
-## Install
-See the repository **README** for detailed install steps and screenshots:  
-https://github.com/FrostTorrents/Plex-Plus
+# Install
+
+Plex Plus runs on Plex Web in Chromium-based browsers (Chrome, Edge, Brave, Opera, Vivaldi, etc.).  
+Firefox support is planned (see **Firefox** below).
+
+---
+
+## Option A: Load from source (recommended for latest builds)
+
+### 1) Get the code
+- **Clone**  
+  ```bash
+  git clone https://github.com/FrostTorrents/Plex-Plus.git
+
 
 ---
 
