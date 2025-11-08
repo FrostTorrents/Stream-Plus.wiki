@@ -50,18 +50,116 @@ Plex Plus adds a minimal on-screen timer, fade to sleep, per-show rules, and an 
 
 # Install
 
-Plex Plus runs on Plex Web in Chromium-based browsers (Chrome, Edge, Brave, Opera, Vivaldi, etc.).  
-Firefox support is planned (see **Firefox** below).
+Plex Plus is a Manifest V3 extension that runs in Chromium-based browsers.
+
+**Tested:** Chrome, Edge, Brave, Opera (and most Chromium-based browsers)  
+**Firefox:** Add-on is planned next
 
 ---
 
-## Option A: Load from source (recommended for latest builds)
+## Option A: Load Unpacked (recommended for dev builds)
 
-### 1) Get the code
-- **Clone**  
-  ```bash
-  git clone https://github.com/FrostTorrents/Plex-Plus.git
+This installs the extension from the source folder so you can update by pulling from GitHub.
 
+### 1) Get the files
+- **Clone** the repo or **Download ZIP** and extract it.
+- Make sure the folder contains `manifest.json` at the top level (not nested one folder deeper).
+
+### 2) Turn on developer mode
+
+**Chrome / Brave / Vivaldi**
+- Go to `chrome://extensions`
+- Toggle **Developer mode** (top-right)
+
+**Microsoft Edge**
+- Go to `edge://extensions`
+- Toggle **Developer mode**
+
+**Opera**
+- Go to `opera://extensions`
+- Toggle **Developer mode**
+
+### 3) Load the folder
+- Click **Load unpacked**
+- Select the **Plex-Plus** folder (the one with `manifest.json` in it)
+- You should now see **Plex Plus** listed and enabled
+
+> If you see “Manifest is not valid JSON”, check that `manifest.json` has no trailing commas and that you selected the correct folder.
+
+---
+
+## Updating the unpacked build
+
+When you pull new changes from GitHub:
+
+- Go to your extensions page  
+- Click **Reload** (Chrome/Brave) or **Update** (Edge/Opera) on **Plex Plus**  
+- Refresh your Plex Web tab
+
+---
+
+## Basic usage check (first run)
+
+1. Open **Plex Web** (plex.tv) and start playing any video  
+2. Click the **Plex Plus** toolbar icon  
+3. Pick a preset (15/30/60) or set a custom time, choose the end action, and click **Start**  
+4. Look for the small overlay at the **bottom-right** of the player  
+   - Use **−10m / +10m** to adjust on the fly  
+   - Click **×** to cancel  
+5. The **sliders** icon at the **top-left** (near the Plex back arrow) opens a popover for:
+   - Skip Intro  
+   - Skip Credits  
+   - Lower Volume (series-wide)
+
+> If playback isn’t running, the timer waits and starts counting down once the video starts.
+
+---
+
+## Permissions (what and why)
+
+- `activeTab` – allows the popup to talk to the current Plex tab
+- `scripting` – injects the overlay and logic into Plex Web
+- `storage` – saves your settings and per-show rules locally
+
+No telemetry or external requests.
+
+---
+
+## Common issues & fixes
+
+**“Manifest is not valid JSON”**  
+- Ensure you loaded the folder that directly contains `manifest.json`  
+- Remove any trailing commas in JSON (especially after the last item in arrays/objects)
+
+**No overlay on the player**  
+- Make sure a timer is running and **Show countdown** is enabled in the popup  
+- If opacity was lowered, hold **Shift** and scroll **up** to increase opacity  
+- Refresh the Plex Web tab after installing or reloading the extension
+
+**Timer starts then pauses**  
+- The timer automatically pauses while the video is paused. Hit **Play** to resume the countdown.
+
+**Skipper clicked the wrong thing**  
+- Update the extension to the latest (we explicitly exclude seek/next buttons)  
+- For a series that should never skip intros or credits, set that in the rules popover
+
+**Rules icon not visible**  
+- It hides during active playback. Pause the video, or open the show page (preplay) to see it.
+
+---
+
+## Uninstall
+
+- Open your extensions page  
+- Remove or disable **Plex Plus**  
+- Local settings and rules stored in `chrome.storage.local` will be removed when the extension is removed
+
+---
+
+## Firefox (planned)
+
+A Firefox add-on is next on the roadmap. If you’re interested in testing, watch or comment on the GitHub issues:
+https://github.com/FrostTorrents/Plex-Plus/issues
 
 ---
 
